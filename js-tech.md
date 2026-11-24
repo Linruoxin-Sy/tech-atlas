@@ -99,6 +99,12 @@
 - `react-native-svg`：在开发中使用 svg 图片
 - `Nativewind`：在 React Native 中使用 TailWind CSS
 
+# Electron
+
+- `Electron Forge`：框架
+- `@crosscopy/clipboard`：监听剪切板
+- `electron-store`：简单的数据持久化
+
 # Auth
 
 - `Better Auth`
@@ -108,7 +114,7 @@
 
 - `Prisma`
 - `Drizzle`：还没发布正式版
-- `Sequelize`：有点坑，慎用，适合初学 ORM 概念，v6 版本 TS 支持不太好
+- `Sequelize`：坑多，慎用，适合初学 ORM 概念，v6 版本 TS 支持不太好
 
 # Backend Framework
 
